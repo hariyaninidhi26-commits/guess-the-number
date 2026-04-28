@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Guess The Number</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+<div class="game-container">
+  <h1>Guess the Number</h1>
+  <p>Between 1 and 1000</p>
+
+  <input type="number" id="guessInput" placeholder="Enter number" />
+  <br>
+
+  <button class="check-btn" onclick="checkGuess()">Check</button>
+  <button class="reset-btn" onclick="resetGame()">Reset</button>
+
+  <div class="message" id="message"></div>
+
+  <div class="score"> Score: <span id="score">20</span></div>
+  <div class="score"> High Score: <span id="highScore">0</span></div>
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>
